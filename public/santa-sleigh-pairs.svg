@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -25 600 255" role="img" aria-label="Santa Claus en su trineo tirado por cuatro renos en dos parejas">
+  <defs>
+    <linearGradient id="santaRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5d7a"/>
+      <stop offset="0.55" stop-color="#d92d4f"/>
+      <stop offset="1" stop-color="#9f1735"/>
+    </linearGradient>
+    <linearGradient id="sleighBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd44d"/>
+      <stop offset="1" stop-color="#e29a23"/>
+    </linearGradient>
+    <linearGradient id="deerFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99455"/>
+      <stop offset="1" stop-color="#a95f2f"/>
+    </linearGradient>
+    <linearGradient id="deerBelly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe2b8"/>
+      <stop offset="1" stop-color="#f0b87a"/>
+    </linearGradient>
+    <filter id="deepShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="3.5" flood-color="#131c36" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <style>
+    .transition-team { animation: transitionTeamFly 1.7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .transition-reindeer { animation: reindeerBounce 0.9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center bottom; }
+    .transition-reindeer--back { animation-delay: -0.35s; }
+    .transition-reindeer--upper-back { animation-delay: -0.18s; }
+    .transition-reindeer--upper-front { animation-delay: -0.52s; }
+    .reindeer-leg { animation: reindeerLeg 0.55s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center top; }
+    .reindeer-leg--b { animation-delay: -0.27s; }
+    .reindeer-leg--c { animation-delay: -0.14s; }
+    .reindeer-leg--d { animation-delay: -0.41s; }
+    .santa-wave { animation: santaWave 0.95s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 20% 75%; }
+    .santa-scarf { animation: scarfFlap 0.8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: right center; }
+    .transition-star { animation: transitionStarTwinkle 1.3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .transition-star--2 { animation-delay: -0.45s; }
+    .transition-star--3 { animation-delay: -0.85s; }
+    .transition-snow { animation: transitionSnowFloat 2.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .transition-moon { animation: transitionMoonPulse 2.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .transition-speed { animation: speedDash 0.8s linear infinite; }
+
+    @keyframes transitionTeamFly {
+      from { transform: translateY(2px) rotate(-1.2deg); }
+      to { transform: translateY(-7px) rotate(1.2deg); }
+    }
+    @keyframes reindeerBounce {
+      from { transform: translateY(1px) rotate(-1.5deg); }
+      to { transform: translateY(-4px) rotate(1.5deg); }
+    }
+    @keyframes reindeerLeg {
+      from { transform: rotate(18deg); }
+      to { transform: rotate(-24deg); }
+    }
+    @keyframes santaWave {
+      from { transform: rotate(-10deg); }
+      to { transform: rotate(18deg); }
+    }
+    @keyframes scarfFlap {
+      from { transform: rotate(-7deg); }
+      to { transform: rotate(10deg); }
+    }
+    @keyframes transitionStarTwinkle {
+      from { opacity: 0.35; transform: scale(0.72) rotate(-12deg); }
+      to { opacity: 1; transform: scale(1.15) rotate(12deg); }
+    }
+    @keyframes transitionSnowFloat {
+      from { transform: translateY(0); opacity: 0.55; }
+      to { transform: translateY(5px); opacity: 1; }
+    }
+    @keyframes transitionMoonPulse {
+      from { transform: scale(0.96); opacity: 0.9; }
+      to { transform: scale(1.04); opacity: 1; }
+    }
+    @keyframes speedDash {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -28; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .transition-team, .transition-reindeer, .reindeer-leg, .santa-wave, .santa-scarf,
+      .transition-star, .transition-snow, .transition-moon, .transition-speed {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Luna despejada arriba a la izquierda y estrellas -->
+  <g opacity="0.95">
+    <circle class="transition-moon" cx="226" cy="40" r="27" fill="#fff4c2" stroke="#1e2a4a" stroke-width="5"/>
+    <circle cx="215" cy="32" r="8" fill="#ffe28a" opacity="0.85"/>
+    <circle cx="236" cy="50" r="5" fill="#ffe28a" opacity="0.8"/>
+    <path class="transition-star" d="M155 28l4 9 10 2-8 6 2 10-8-5-9 5 2-10-7-6 10-2z" fill="#ffd44d" stroke="#1e2a4a" stroke-width="2.7" stroke-linejoin="round"/>
+    <path class="transition-star transition-star--2" d="M226 42l3 7 8 2-6 5 2 8-7-4-7 4 2-8-6-5 8-2z" fill="#3ec6ff" stroke="#1e2a4a" stroke-width="2.5" stroke-linejoin="round"/>
+    <path class="transition-star transition-star--3" d="M296 22l4 8 9 2-7 6 2 9-8-5-8 5 1-9-6-6 9-2z" fill="#ff9fbc" stroke="#1e2a4a" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Líneas de velocidad -->
+  <g fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" opacity="0.65">
+    <path class="transition-speed" d="M-10 88h38" stroke-dasharray="10 8"/>
+    <path class="transition-speed" d="M-22 108h52" stroke-dasharray="14 10" style="animation-delay:-0.25s"/>
+    <path class="transition-speed" d="M0 192h42" stroke-dasharray="9 9" style="animation-delay:-0.5s"/>
+  </g>
+
+  <g class="transition-team" filter="url(#deepShadow)">
+        <g class="transition-reindeer transition-reindeer--back">
+      <g transform="translate(284 94) scale(0.6)">
+      <!-- Patas traseras -->
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Patas delanteras -->
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Cuerpo -->
+      <ellipse cx="54" cy="42" rx="38" ry="23" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="55" cy="49" rx="26" ry="12" fill="url(#deerBelly)"/>
+      <!-- Cola -->
+      <ellipse cx="13" cy="40" rx="8" ry="11" fill="#fff4d9" stroke="#1e2a4a" stroke-width="5"/>
+      <!-- Cuello y cabeza -->
+      <path d="M82 38c8-19 19-28 31-28l7 23c-10 5-17 12-21 22z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="116" cy="24" rx="29" ry="21" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="135" cy="32" rx="16" ry="12" fill="url(#deerBelly)" stroke="#1e2a4a" stroke-width="5"/>
+      <circle cx="149" cy="28" r="8" fill="#ff5d7a" stroke="#1e2a4a" stroke-width="4"/>
+      <circle cx="119" cy="20" r="5" fill="#1e2a4a"/>
+      <circle cx="117.5" cy="18.5" r="1.8" fill="#fff"/>
+      <!-- Oreja -->
+      <path d="M92 8c-10-9-21-8-25 0 6 6 14 9 23 6z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Astas -->
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#1e2a4a" stroke-width="10" stroke-linecap="round"/>
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#f3d99b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Arnés con cascabel -->
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#1e2a4a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#ffd44d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="71" cy="21" r="6.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3.5"/>
+      <circle cx="71" cy="21" r="2.2" fill="#fff4c2"/>
+      <circle cx="88" cy="43" r="6" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g class="transition-reindeer transition-reindeer--upper-back">
+      <g transform="translate(336 24) scale(0.54)">
+      <!-- Patas traseras -->
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Patas delanteras -->
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Cuerpo -->
+      <ellipse cx="54" cy="42" rx="38" ry="23" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="55" cy="49" rx="26" ry="12" fill="url(#deerBelly)"/>
+      <!-- Cola -->
+      <ellipse cx="13" cy="40" rx="8" ry="11" fill="#fff4d9" stroke="#1e2a4a" stroke-width="5"/>
+      <!-- Cuello y cabeza -->
+      <path d="M82 38c8-19 19-28 31-28l7 23c-10 5-17 12-21 22z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="116" cy="24" rx="29" ry="21" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="135" cy="32" rx="16" ry="12" fill="url(#deerBelly)" stroke="#1e2a4a" stroke-width="5"/>
+      <circle cx="149" cy="28" r="8" fill="#ff5d7a" stroke="#1e2a4a" stroke-width="4"/>
+      <circle cx="119" cy="20" r="5" fill="#1e2a4a"/>
+      <circle cx="117.5" cy="18.5" r="1.8" fill="#fff"/>
+      <!-- Oreja -->
+      <path d="M92 8c-10-9-21-8-25 0 6 6 14 9 23 6z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Astas -->
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#1e2a4a" stroke-width="10" stroke-linecap="round"/>
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#f3d99b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Arnés con cascabel -->
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#1e2a4a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#ffd44d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="71" cy="21" r="6.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3.5"/>
+      <circle cx="71" cy="21" r="2.2" fill="#fff4c2"/>
+      <circle cx="88" cy="43" r="6" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g class="transition-reindeer transition-reindeer--front">
+      <g transform="translate(386 90) scale(0.66)">
+      <!-- Patas traseras -->
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Patas delanteras -->
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Cuerpo -->
+      <ellipse cx="54" cy="42" rx="38" ry="23" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="55" cy="49" rx="26" ry="12" fill="url(#deerBelly)"/>
+      <!-- Cola -->
+      <ellipse cx="13" cy="40" rx="8" ry="11" fill="#fff4d9" stroke="#1e2a4a" stroke-width="5"/>
+      <!-- Cuello y cabeza -->
+      <path d="M82 38c8-19 19-28 31-28l7 23c-10 5-17 12-21 22z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="116" cy="24" rx="29" ry="21" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="135" cy="32" rx="16" ry="12" fill="url(#deerBelly)" stroke="#1e2a4a" stroke-width="5"/>
+      <circle cx="149" cy="28" r="8" fill="#ff5d7a" stroke="#1e2a4a" stroke-width="4"/>
+      <circle cx="119" cy="20" r="5" fill="#1e2a4a"/>
+      <circle cx="117.5" cy="18.5" r="1.8" fill="#fff"/>
+      <!-- Oreja -->
+      <path d="M92 8c-10-9-21-8-25 0 6 6 14 9 23 6z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Astas -->
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#1e2a4a" stroke-width="10" stroke-linecap="round"/>
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#f3d99b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Arnés con cascabel -->
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#1e2a4a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#ffd44d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="71" cy="21" r="6.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3.5"/>
+      <circle cx="71" cy="21" r="2.2" fill="#fff4c2"/>
+      <circle cx="88" cy="43" r="6" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g class="transition-reindeer transition-reindeer--upper-front">
+      <g transform="translate(440 14) scale(0.58)">
+      <!-- Patas traseras -->
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--a" d="M28 52l-12 38-9 5" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--b" d="M46 54l5 38-6 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Patas delanteras -->
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--c" d="M72 50l10 36-5 6" fill="none" stroke="url(#deerFur)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#1e2a4a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="reindeer-leg reindeer-leg--d" d="M88 46l17 31-2 6" fill="none" stroke="#cf854b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Cuerpo -->
+      <ellipse cx="54" cy="42" rx="38" ry="23" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="55" cy="49" rx="26" ry="12" fill="url(#deerBelly)"/>
+      <!-- Cola -->
+      <ellipse cx="13" cy="40" rx="8" ry="11" fill="#fff4d9" stroke="#1e2a4a" stroke-width="5"/>
+      <!-- Cuello y cabeza -->
+      <path d="M82 38c8-19 19-28 31-28l7 23c-10 5-17 12-21 22z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="116" cy="24" rx="29" ry="21" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="6"/>
+      <ellipse cx="135" cy="32" rx="16" ry="12" fill="url(#deerBelly)" stroke="#1e2a4a" stroke-width="5"/>
+      <circle cx="149" cy="28" r="8" fill="#ff5d7a" stroke="#1e2a4a" stroke-width="4"/>
+      <circle cx="119" cy="20" r="5" fill="#1e2a4a"/>
+      <circle cx="117.5" cy="18.5" r="1.8" fill="#fff"/>
+      <!-- Oreja -->
+      <path d="M92 8c-10-9-21-8-25 0 6 6 14 9 23 6z" fill="url(#deerFur)" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Astas -->
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#1e2a4a" stroke-width="10" stroke-linecap="round"/>
+      <path d="M101 2C98-15 104-25 114-31M109-12c8-3 14-2 19 4M111-4c-8-1-14 2-19 7" fill="none" stroke="#f3d99b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Arnés con cascabel -->
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#1e2a4a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M76 24c8 8 16 13 25 16" fill="none" stroke="#ffd44d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="71" cy="21" r="6.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3.5"/>
+      <circle cx="71" cy="21" r="2.2" fill="#fff4c2"/>
+      <circle cx="88" cy="43" r="6" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g class="transition-sleigh" transform="translate(16 96) rotate(-6 80 62)">
+      <!-- Patines dorados con volutas trasera y delantera -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-10 96C34 106 96 102 142 84c18-7 32-20 36-35 2-8-4-14-11-13-7 1-12 8-10 15 2 6 9 8 14 6" stroke="#1e2a4a" stroke-width="10"/>
+        <path d="M-10 96C34 106 96 102 142 84c18-7 32-20 36-35 2-8-4-14-11-13-7 1-12 8-10 15 2 6 9 8 14 6" stroke="#ffd44d" stroke-width="5"/>
+        <path d="M-10 96C-26 90-34 74-24 62-16 52-2 56 0 68c1 8-5 14-12 11" stroke="#1e2a4a" stroke-width="10"/>
+        <path d="M-10 96C-26 90-34 74-24 62-16 52-2 56 0 68c1 8-5 14-12 11" stroke="#ffd44d" stroke-width="5"/>
+      </g>
+      <path d="M42 88l-4 11M108 86l4 10" fill="none" stroke="#1e2a4a" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Cuerpo rojo clásico con molduras doradas -->
+      <path d="M4 64C0 42 12 22 32 18 48 15 58 25 56 40L56 62 116 58C134 56 148 48 158 32L158 64C150 84 122 96 86 98 52 100 20 94 6 82Z"
+            fill="url(#santaRed)" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M12 62C10 44 20 28 32 26 40 25 46 31 46 40L46 66L116 62C132 60 144 52 154 38"
+            fill="none" stroke="#ffd44d" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M12 80C40 93 86 95 124 84C140 79 150 72 156 64"
+            fill="none" stroke="#ffd44d" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Voluta dorada del frente (derecha) -->
+      <path d="M150 34C155 20 172 14 180 24 186 32 182 46 170 51 160 55 150 49 151 40 152 32 163 30 168 37 171 42 167 47 162 45"
+            fill="none" stroke="#1e2a4a" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M150 34C155 20 172 14 180 24 186 32 182 46 170 51 160 55 150 49 151 40 152 32 163 30 168 37 171 42 167 47 162 45"
+            fill="none" stroke="#ffd44d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Saco de regalos detrás de Santa -->
+      <path d="M4 42C2 24 16 12 34 14 48 15 56 26 52 42 48 54 12 54 4 42z"
+            fill="#bf7b3b" stroke="#1e2a4a" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M6 29c12 7 30 7 44 0" fill="none" stroke="#ffd44d" stroke-width="5" stroke-linecap="round"/>
+      <rect x="22" y="8" width="24" height="22" rx="4" fill="#3ec6ff" stroke="#1e2a4a" stroke-width="5" transform="rotate(-8 34 19)"/>
+      <path d="M34 9v20M23 19h22" fill="none" stroke="#ffd44d" stroke-width="4"/>
+      <circle cx="47" cy="43" r="7" fill="#ff5d8f" stroke="#1e2a4a" stroke-width="3.5"/>
+
+      <!-- Santa sentado de perfil, mirando y con las botas hacia la derecha -->
+      <g>
+        <!-- Pierna y bota hacia adelante (derecha) -->
+        <path d="M120 54l26 0c8 0 10 6 6 11l-9 8c-6-3-13-3-21-2z" fill="url(#santaRed)" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M146 62l14 0c9 0 11 10 2 12l-19 0c-4 0-6-4-4-8z" fill="#1e2a4a" stroke="#1e2a4a" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Torso -->
+        <path d="M58 66c-2-27 12-49 36-51 22-2 38 13 40 35v14H60z"
+              fill="url(#santaRed)" stroke="#1e2a4a" stroke-width="5.5" stroke-linejoin="round"/>
+        <path d="M64 54c20 7 46 7 66 0" fill="none" stroke="#1e2a4a" stroke-width="8"/>
+        <rect x="91" y="50" width="13" height="13" rx="2.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+        <!-- Brazo saludando hacia adelante/arriba (derecha) -->
+        <g class="santa-wave">
+          <path d="M120 30c13-10 22-22 21-35" fill="none" stroke="#1e2a4a" stroke-width="15" stroke-linecap="round"/>
+          <path d="M120 30c13-10 22-22 21-35" fill="none" stroke="#e02d4e" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="141" cy="-8" r="9" fill="#ffd7b5" stroke="#1e2a4a" stroke-width="4.5"/>
+        </g>
+        <!-- Cabeza de perfil mirando a la derecha -->
+        <circle cx="104" cy="3" r="18" fill="#ffd7b5" stroke="#1e2a4a" stroke-width="5"/>
+        <path d="M87 11c-2 16 6 27 19 29 13-1 21-11 19-29-6 5-13 8-19 8s-13-3-19-8z"
+              fill="#fffaf0" stroke="#1e2a4a" stroke-width="4.5" stroke-linejoin="round"/>
+        <circle cx="113" cy="4" r="3.2" fill="#1e2a4a"/>
+        <circle cx="112" cy="3" r="1.1" fill="#fff"/>
+        <path d="M108-1c3-2 6-1 8 1" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="124" cy="10" rx="6.5" ry="5.5" fill="#ff8a9f" stroke="#1e2a4a" stroke-width="2.8"/>
+        <path d="M117 16c4 3 9 4 13 3" fill="none" stroke="#fffaf0" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Gorro hacia atrás/arriba con borla a la derecha -->
+        <g transform="translate(0 -7)">
+          <path d="M83-5c3-18 16-27 30-23 10 3 14 12 13 22-12-6-28-6-43 1z"
+                fill="url(#santaRed)" stroke="#1e2a4a" stroke-width="5.5" stroke-linejoin="round"/>
+          <path d="M80-4c13-6 32-6 47 0 3 1 3 4 2 7l-1 4c-1 3-4 4-7 3-11-4-24-4-35 0-3 1-6 0-7-3l-1-5c-1-3 0-5 2-6z"
+                fill="#fffaf0" stroke="#1e2a4a" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="128" cy="-24" r="8.5" fill="#fffaf0" stroke="#1e2a4a" stroke-width="4.5"/>
+        </g>
+        <!-- Bufanda ondeando hacia atrás (izquierda) -->
+        <path class="santa-scarf" d="M84 28C68 33 56 41 48 51c10 3 20 0 28-5 2 6 7 9 13 9 1-11 0-19-5-27z"
+              fill="#3ddc97" stroke="#1e2a4a" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Anilla frontal del trineo para las riendas -->
+      <circle cx="164" cy="50" r="7.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3.5"/>
+      <circle cx="164" cy="50" r="2.4" fill="#fff4c2"/>
+    </g>
+
+    <!-- Riendas: dos parejas (inferior y superior) -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M178.3 137.3C237.6 135.8 294.0 109.7 326.6 106.6" stroke="#1e2a4a" stroke-width="6"/>
+      <path d="M178.3 137.3C237.6 135.8 294.0 109.7 326.6 106.6" stroke="#ffd44d" stroke-width="2.8"/>
+      <path d="M336.8 119.8C375.2 119.0 411.8 105.5 432.9 103.9" stroke="#1e2a4a" stroke-width="6"/>
+      <path d="M336.8 119.8C375.2 119.0 411.8 105.5 432.9 103.9" stroke="#ffd44d" stroke-width="2.8"/>
+      <path d="M178.3 137.3C256.7 132.2 331.2 45.5 374.3 35.3" stroke="#1e2a4a" stroke-width="6"/>
+      <path d="M178.3 137.3C256.7 132.2 331.2 45.5 374.3 35.3" stroke="#ffd44d" stroke-width="2.8"/>
+      <path d="M383.5 47.2C422.6 46.2 459.7 28.3 481.2 26.2" stroke="#1e2a4a" stroke-width="6"/>
+      <path d="M383.5 47.2C422.6 46.2 459.7 28.3 481.2 26.2" stroke="#ffd44d" stroke-width="2.8"/>
+    </g>
+    <circle cx="178.3" cy="137.3" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="326.6" cy="106.6" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="336.8" cy="119.8" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="374.3" cy="35.3" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="383.5" cy="47.2" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="432.9" cy="103.9" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="444.1" cy="118.4" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="481.2" cy="26.2" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+    <circle cx="491.0" cy="38.9" r="4.5" fill="#ffd44d" stroke="#1e2a4a" stroke-width="3"/>
+  </g>
+
+  <!-- Copitos de nieve -->
+  <g fill="#fffaf0">
+    <circle class="transition-snow" cx="54" cy="142" r="3" style="animation-delay:-0.8s"/>
+    <circle class="transition-snow" cx="168" cy="160" r="3.5" style="animation-delay:-1.3s"/>
+    <circle class="transition-snow" cx="252" cy="118" r="3" style="animation-delay:-0.4s"/>
+    <circle class="transition-snow" cx="344" cy="148" r="3.5" style="animation-delay:-1s"/>
+    <circle class="transition-snow" cx="520" cy="122" r="4" style="animation-delay:-1.6s"/>
+    <circle class="transition-snow" cx="120" cy="198" r="3.5" style="animation-delay:-1s"/>
+  </g>
+</svg>

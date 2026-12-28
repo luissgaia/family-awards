@@ -1,0 +1,63 @@
+{
+  "name": "family-awards-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Family Awards 2026 — votaciones familiares con link general, respuestas bloqueadas y panel de administración.",
+  "engines": {
+    "node": ">=20.20.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:seed": "DEV_SEED=1 npm run dev",
+    "dev:sim": "DEV_SEED=1 ALLOW_DEV_CLOCK=1 VOTE_NOW=2026-12-26T10:00:00-06:00 npm run dev",
+    "dev:presentation": "DEV_SEED=1 ALLOW_DEV_CLOCK=1 VOTE_NOW=2026-12-30T10:00:00-06:00 npm run dev",
+    "dev:api": "tsx watch --clear-screen=false scripts/dev-server.ts",
+    "dev:web": "vite",
+    "dev:links": "tsx scripts/dev-links.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "aws": "bash scripts/aws-project.sh aws",
+    "ampx": "bash scripts/aws-project.sh npx ampx",
+    "sandbox": "npm run ampx -- sandbox"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.922.0",
+    "@aws-sdk/client-s3": "^3.1190.0",
+    "@aws-sdk/lib-dynamodb": "^3.922.0",
+    "@aws-sdk/s3-presigned-post": "^3.1190.0",
+    "@aws-sdk/s3-request-presigner": "^3.1190.0",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.25.1",
+    "@aws-amplify/backend-cli": "^1.10.1",
+    "@playwright/test": "^1.66.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/aws-lambda": "^8.10.160",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "~5.1.2",
+    "aws-cdk-lib": "2.279.0",
+    "concurrently": "^9.2.1",
+    "constructs": "^10.6.0",
+    "dotenv": "^17.2.3",
+    "jsdom": "^31.3.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "~7.3.1",
+    "vitest": "^5.1.2"
+  }
+}

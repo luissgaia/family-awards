@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1f4a96" />
+    <meta
+      name="description"
+      content="Family Awards 2026: la votación de fin de año. Quince categorías, elige tu nombre y vota una vez por pregunta."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Family Awards 2026" />
+    <meta property="og:title" content="Family Awards 2026" />
+    <meta
+      property="og:description"
+      content="Family Awards 2026: la votación de fin de año. Quince categorías, elige tu nombre y vota una vez por pregunta."
+    />
+    <meta property="og:image:alt" content="Family Awards 2026: los premios más legendarios" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Family Awards 2026" />
+    <meta
+      name="twitter:description"
+      content="Family Awards 2026: la votación de fin de año. Quince categorías, elige tu nombre y vota una vez por pregunta."
+    />
+    <meta name="twitter:image:alt" content="Family Awards 2026: los premios más legendarios" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Family Awards 2026</title>
+    <script>
+      window.__familyAwardsSplashStart = performance.now();
+    </script>
+    <style>
+      /* Splash crítico: se muestra antes de que cargue React y CSS. */
+      html,
+      body {
+        margin: 0;
+        background: #1f4a96;
+      }
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 18% 18%, rgba(255, 212, 77, 0.2), transparent 40%),
+          radial-gradient(circle at 84% 78%, rgba(255, 93, 143, 0.22), transparent 44%),
+          linear-gradient(155deg, #2c64b8 0%, #1f4a96 48%, #273c83 100%);
+        color: #fff8ec;
+        font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+      #splash.is-hiding {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      #splash .splash__glow {
+        position: absolute;
+        border-radius: 999px;
+        filter: blur(70px);
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      #splash .splash__glow--gold {
+        width: 300px;
+        height: 300px;
+        top: -90px;
+        right: -60px;
+        background: #d6a74b;
+        animation: splash-drift 9s ease-in-out infinite alternate;
+      }
+      #splash .splash__glow--berry {
+        width: 340px;
+        height: 340px;
+        bottom: -130px;
+        left: -90px;
+        background: #6d58c9;
+        animation: splash-drift 11s ease-in-out -3s infinite alternate-reverse;
+      }
+      #splash .splash__snow {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+      }
+      #splash .splash__snow span {
+        position: absolute;
+        top: -12px;
+        border-radius: 999px;
+        background: rgba(255, 248, 236, 0.82);
+        animation: splash-snow linear infinite;
+      }
+      #splash .splash__content {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px;
+        text-align: center;
+        max-width: 720px;
+      }
+      #splash .splash__mascots {
+        display: block;
+        width: min(76vw, 340px);
+        height: auto;
+        margin-bottom: 10px;
+        filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.28));
+        animation: splash-mascots-in 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.15) both, splash-mascots-bob 2.6s ease-in-out 0.9s infinite;
+      }
+      #splash .splash__eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 14px;
+        color: #e8c170;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        animation: splash-rise 0.7s ease-out 0.15s both;
+      }
+      #splash .splash__eyebrow::before,
+      #splash .splash__eyebrow::after {
+        content: '';
+        width: 26px;
+        height: 1px;
+        background: rgba(232, 193, 112, 0.55);
+      }
+      #splash .splash__title {
+        margin: 0;
+        font-family: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+        font-size: clamp(2.7rem, 8vw, 5.2rem);
+        font-weight: 640;
+        letter-spacing: -0.035em;
+        line-height: 0.95;
+        text-wrap: balance;
+        animation: splash-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
+      }
+      #splash .splash__title em {
+        color: #e8c170;
+        font-weight: 500;
+      }
+      #splash .splash__title span {
+        display: inline-block;
+        margin-left: 0.08em;
+        padding: 0.06em 0.34em 0.1em;
+        border: 1px solid rgba(232, 193, 112, 0.55);
+        border-radius: 999px;
+        color: #f3d99b;
+        font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+        font-size: 0.28em;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        vertical-align: middle;
+        transform: translateY(-0.5em);
+      }
+      #splash .splash__tagline {
+        margin: 18px 0 0;
+        color: rgba(255, 248, 236, 0.82);
+        font-size: clamp(0.95rem, 2vw, 1.08rem);
+        animation: splash-rise 0.7s ease-out 0.35s both;
+      }
+      #splash .splash__loader {
+        position: relative;
+        width: min(240px, 62vw);
+        height: 4px;
+        margin-top: 32px;
+        border-radius: 999px;
+        background: rgba(255, 248, 236, 0.14);
+        overflow: hidden;
+        animation: splash-rise 0.7s ease-out 0.45s both;
+      }
+      #splash .splash__loader span {
+        position: absolute;
+        inset: 0;
+        width: 42%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, rgba(232, 193, 112, 0.2), #e8c170 45%, #fff3cf 55%, rgba(232, 193, 112, 0.2));
+        animation: splash-load 1.25s ease-in-out infinite;
+      }
+      #splash .splash__loading {
+        margin: 12px 0 0;
+        color: rgba(255, 248, 236, 0.62);
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        animation: splash-rise 0.7s ease-out 0.5s both;
+      }
+      #splash .splash__foot {
+        position: absolute;
+        z-index: 1;
+        bottom: 22px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        padding: 0 20px;
+        text-align: center;
+        color: rgba(255, 248, 236, 0.46);
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        animation: splash-rise 0.8s ease-out 0.6s both;
+      }
+      @keyframes splash-mascots-in {
+        from { opacity: 0; transform: translateY(22px) scale(0.78) rotate(-5deg); }
+        70% { opacity: 1; transform: translateY(-4px) scale(1.04) rotate(1deg); }
+        to { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
+      }
+      @keyframes splash-mascots-bob {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes splash-rise {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes splash-load {
+        0% { transform: translateX(-110%); }
+        100% { transform: translateX(260%); }
+      }
+      @keyframes splash-drift {
+        from { transform: translate3d(0, 0, 0) scale(1); }
+        to { transform: translate3d(-24px, 22px, 0) scale(1.08); }
+      }
+      @keyframes splash-snow {
+        0% { transform: translate3d(0, -10px, 0); opacity: 0; }
+        12% { opacity: 0.8; }
+        100% { transform: translate3d(28px, 105vh, 0); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #splash .splash__glow,
+        #splash .splash__snow,
+        #splash .splash__mascots,
+        #splash .splash__eyebrow,
+        #splash .splash__title,
+        #splash .splash__tagline,
+        #splash .splash__loader,
+        #splash .splash__loader span,
+        #splash .splash__loading,
+        #splash .splash__foot {
+          animation: none !important;
+        }
+        #splash .splash__snow {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="splash" role="status" aria-label="Cargando Family Awards 2026">
+      <div class="splash__glow splash__glow--gold" aria-hidden="true"></div>
+      <div class="splash__glow splash__glow--berry" aria-hidden="true"></div>
+      <div class="splash__snow" aria-hidden="true">
+        <span style="left: 7%; width: 5px; height: 5px; animation-duration: 12s; animation-delay: -2s"></span>
+        <span style="left: 16%; width: 7px; height: 7px; animation-duration: 15s; animation-delay: -7s"></span>
+        <span style="left: 26%; width: 4px; height: 4px; animation-duration: 10s; animation-delay: -4s"></span>
+        <span style="left: 37%; width: 6px; height: 6px; animation-duration: 14s; animation-delay: -9s"></span>
+        <span style="left: 48%; width: 4px; height: 4px; animation-duration: 11s; animation-delay: -1s"></span>
+        <span style="left: 58%; width: 7px; height: 7px; animation-duration: 16s; animation-delay: -11s"></span>
+        <span style="left: 68%; width: 5px; height: 5px; animation-duration: 12s; animation-delay: -5s"></span>
+        <span style="left: 78%; width: 6px; height: 6px; animation-duration: 13s; animation-delay: -8s"></span>
+        <span style="left: 88%; width: 4px; height: 4px; animation-duration: 10s; animation-delay: -3s"></span>
+        <span style="left: 94%; width: 6px; height: 6px; animation-duration: 15s; animation-delay: -12s"></span>
+        <span style="left: 22%; width: 4px; height: 4px; animation-duration: 17s; animation-delay: -13s"></span>
+        <span style="left: 63%; width: 4px; height: 4px; animation-duration: 16s; animation-delay: -6s"></span>
+      </div>
+      <div class="splash__content">
+        <img class="splash__mascots" src="/loading-mascots.svg" alt="" draggable="false" />
+        <p class="splash__eyebrow">Edición 2026</p>
+        <h1 class="splash__title">Family <em>Awards</em> <span>2026</span></h1>
+        <p class="splash__tagline">Los premios más legendarios</p>
+        <div class="splash__loader" aria-hidden="true"><span></span></div>
+        <p class="splash__loading">Preparando la fiesta…</p>
+      </div>
+      <p class="splash__foot">15 categorías · 10 nominados · 1 voto por pregunta</p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

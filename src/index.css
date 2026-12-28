@@ -1,0 +1,6 @@
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/landing.css';
+@import './styles/voter.css';
+@import './styles/admin.css';
+@import './styles/presentation.css';

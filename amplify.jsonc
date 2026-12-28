@@ -1,0 +1,17 @@
+{
+  // Configuración de AWS Amplify Gen 3 (hosting del frontend).
+  // El backend Gen 2 (DynamoDB, S3, Lambda y API Gateway) se despliega aparte
+  // con `npx ampx deploy` (ver README); su URL llega como VITE_API_URL.
+  "name": "family-awards",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // React Router maneja /admin y /v/<token> en el navegador.
+  "spa_fallback": "/index.html",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}

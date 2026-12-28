@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Santa Claus y sus renos</title>
+  <desc id="desc">Silueta de Santa Claus en su trineo jalado por cuatro renos volando frente a la luna llena sobre un bosque de pinos.</desc>
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03132f"/>
+      <stop offset="0.42" stop-color="#0c3a78"/>
+      <stop offset="0.72" stop-color="#0a2a5c"/>
+      <stop offset="1" stop-color="#05162f"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#d9ecff" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#7db6f0" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#7db6f0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="42%" cy="38%" r="68%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#eef5ff"/>
+      <stop offset="0.85" stop-color="#c8dcf5"/>
+      <stop offset="1" stop-color="#9fc0e6"/>
+    </radialGradient>
+    <linearGradient id="trailFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcecff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#dcecff" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <g id="pine">
+      <path d="M0 0 L-17 42 L-7 42 L-27 92 L-13 92 L-37 146 L-21 146 L-47 206 L47 206 L21 146 L37 146 L13 92 L27 92 L7 42 L17 42 Z"/>
+    </g>
+
+    <g id="reindeer">
+      <ellipse cx="42" cy="46" rx="27" ry="12"/>
+      <path d="M60 42 Q76 34 85 22 Q91 14 99 18 Q108 22 104 30 Q97 41 78 49 Z"/>
+      <path d="M96 18 Q108 14 116 20 Q110 27 98 27 Z"/>
+      <path d="M28 52 L10 76 M20 56 L0 82 M58 54 L74 78 M68 52 L88 68 M17 42 L7 36" fill="none" stroke-width="5" stroke-linecap="round"/>
+      <path d="M91 16 L88 -2 M88 5 L77 -4 M89 9 L98 0 M97 15 L108 7 M102 13 L113 11" fill="none" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <g id="sleigh">
+      <path d="M0 36 Q28 18 72 22 L112 16 Q132 24 121 47 L99 60 Q52 68 10 55 Q-16 46 0 36 Z"/>
+      <path d="M-22 65 Q46 84 134 63" fill="none" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-7 54 L-7 65 M98 56 L98 69" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <!-- Santa sentado -->
+      <path d="M36 34 Q50 10 78 22 L88 38 Q62 47 36 34 Z"/>
+      <circle cx="67" cy="13" r="10"/>
+      <path d="M55 12 Q67 -2 78 8 L74 17 Q64 13 54 17 Z"/>
+      <circle cx="79" cy="5" r="3.2"/>
+      <path d="M77 12 Q86 15 83 24" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <!-- saco -->
+      <path d="M12 24 Q31 3 46 25 Q28 37 12 24 Z"/>
+      <path d="M10 26 Q28 38 46 27" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <style>
+    .team { animation: sleighFlight 3s ease-in-out both; }
+    .trail { animation: trailDrift 3s ease-in-out both; }
+    .star { animation: starTwinkle 2.4s ease-in-out infinite; }
+    .moon-core { animation: moonPulse 3s ease-in-out infinite; }
+    @keyframes sleighFlight {
+      0% { transform: translate(-34px, 16px); opacity: 0; }
+      15% { opacity: 1; }
+      55% { transform: translate(0, 0); opacity: 1; }
+      100% { transform: translate(26px, -9px); opacity: 1; }
+    }
+    @keyframes trailDrift {
+      0% { transform: translate(-30px, 8px); opacity: 0; }
+      25% { opacity: 0.9; }
+      100% { transform: translate(24px, -6px); opacity: 0.55; }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes moonPulse {
+      0%, 100% { opacity: 0.96; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .team, .trail, .star, .moon-core { animation: none; }
+    }
+  </style>
+
+  <rect width="720" height="360" rx="26" fill="url(#nightSky)"/>
+
+  <!-- Estrellas -->
+  <g fill="#dcecff">
+    <circle class="star" cx="46" cy="48" r="2.2"/>
+    <circle class="star" cx="96" cy="112" r="1.6"/>
+    <circle class="star" cx="152" cy="34" r="2"/>
+    <circle class="star" cx="218" cy="84" r="1.5"/>
+    <circle class="star" cx="292" cy="28" r="2.4"/>
+    <circle class="star" cx="468" cy="46" r="1.8"/>
+    <circle class="star" cx="548" cy="82" r="2.1"/>
+    <circle class="star" cx="626" cy="38" r="1.7"/>
+    <circle class="star" cx="676" cy="116" r="2.2"/>
+    <circle class="star" cx="62" cy="192" r="1.6"/>
+    <circle class="star" cx="588" cy="172" r="1.8"/>
+    <circle class="star" cx="664" cy="214" r="1.4"/>
+    <circle class="star" cx="118" cy="70" r="1.3"/>
+    <circle class="star" cx="484" cy="110" r="1.3"/>
+  </g>
+  <g fill="#ffffff">
+    <path class="star" d="M128 142l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4 2.4-6z"/>
+    <path class="star" d="M590 136l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z"/>
+    <path class="star" d="M212 64l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8 1.8-4.4z"/>
+    <path class="star" d="M648 72l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6 1.6-4z"/>
+  </g>
+
+  <!-- Luna llena -->
+  <circle cx="360" cy="146" r="168" fill="url(#moonGlow)"/>
+  <circle class="moon-core" cx="360" cy="146" r="102" fill="url(#moon)"/>
+  <g fill="#a8c2df" opacity="0.35">
+    <ellipse cx="326" cy="112" rx="20" ry="14" transform="rotate(-24 326 112)"/>
+    <ellipse cx="388" cy="164" rx="24" ry="16" transform="rotate(18 388 164)"/>
+    <circle cx="344" cy="188" r="12"/>
+    <circle cx="408" cy="102" r="10"/>
+    <circle cx="304" cy="158" r="8"/>
+  </g>
+  <circle cx="360" cy="146" r="102" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Estela de chispas detrás del trineo -->
+  <g class="trail" fill="#dcecff">
+    <circle cx="24" cy="188" r="1.6" opacity="0.35"/>
+    <circle cx="42" cy="178" r="1.9" opacity="0.4"/>
+    <circle cx="58" cy="190" r="1.4" opacity="0.42"/>
+    <circle cx="74" cy="172" r="2" opacity="0.48"/>
+    <circle cx="88" cy="184" r="1.5" opacity="0.52"/>
+    <circle cx="104" cy="166" r="2.2" opacity="0.58"/>
+    <circle cx="118" cy="178" r="1.7" opacity="0.62"/>
+    <circle cx="132" cy="160" r="1.5" opacity="0.68"/>
+    <circle cx="145" cy="172" r="1.8" opacity="0.72"/>
+    <circle cx="158" cy="154" r="1.4" opacity="0.76"/>
+    <path d="M68 154l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8 1.8-4.4z" opacity="0.6"/>
+    <path d="M112 196l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6 1.6-3.8z" opacity="0.55"/>
+    <path d="M154 186l1.4 3.4 3.4 1.4-3.4 1.4-1.4 3.4-1.4-3.4-3.4-1.4 3.4-1.4 1.4-3.4z" opacity="0.5"/>
+  </g>
+
+  <!-- Equipo de Santa: trineo y cuatro renos -->
+  <g class="team" fill="#05152f" stroke="#05152f">
+    <g transform="translate(124 132)">
+      <use href="#sleigh"/>
+      <use href="#reindeer" transform="translate(160 4) scale(0.72)"/>
+      <use href="#reindeer" transform="translate(250 -5) scale(0.72)"/>
+      <use href="#reindeer" transform="translate(340 3) scale(0.72)"/>
+      <use href="#reindeer" transform="translate(430 -7) scale(0.72)"/>
+      <g fill="none" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+        <path d="M118 34 Q152 29 193 39"/>
+        <path d="M118 37 Q212 23 282 37"/>
+        <path d="M118 40 Q242 25 372 41"/>
+        <path d="M118 44 Q282 30 462 46"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bosque de pinos en silueta -->
+  <g fill="#071a37">
+    <use href="#pine" transform="translate(42 220) scale(0.62)"/>
+    <use href="#pine" transform="translate(116 212) scale(0.7)"/>
+    <use href="#pine" transform="translate(186 224) scale(0.6)"/>
+    <use href="#pine" transform="translate(256 214) scale(0.68)"/>
+    <use href="#pine" transform="translate(326 222) scale(0.62)"/>
+    <use href="#pine" transform="translate(398 212) scale(0.7)"/>
+    <use href="#pine" transform="translate(470 224) scale(0.6)"/>
+    <use href="#pine" transform="translate(542 214) scale(0.68)"/>
+    <use href="#pine" transform="translate(614 222) scale(0.62)"/>
+    <use href="#pine" transform="translate(686 214) scale(0.7)"/>
+  </g>
+  <g fill="#031026">
+    <use href="#pine" transform="translate(0 234) scale(0.66)"/>
+    <use href="#pine" transform="translate(72 198) scale(0.82)"/>
+    <use href="#pine" transform="translate(148 226) scale(0.68)"/>
+    <use href="#pine" transform="translate(224 192) scale(0.85)"/>
+    <use href="#pine" transform="translate(304 216) scale(0.74)"/>
+    <use href="#pine" transform="translate(378 196) scale(0.83)"/>
+    <use href="#pine" transform="translate(452 222) scale(0.7)"/>
+    <use href="#pine" transform="translate(528 188) scale(0.88)"/>
+    <use href="#pine" transform="translate(604 210) scale(0.76)"/>
+    <use href="#pine" transform="translate(676 194) scale(0.84)"/>
+    <use href="#pine" transform="translate(742 206) scale(0.78)"/>
+  </g>
+  <path d="M0 342 Q120 326 240 338 Q360 350 480 334 Q600 320 720 338 L720 360 L0 360 Z" fill="#020b1c"/>
+  <rect x="0" y="352" width="720" height="8" rx="4" fill="#020b1c"/>
+</svg>

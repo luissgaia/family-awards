@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+.npm
+
+# Build output
+dist
+dist-ssr
+coverage
+playwright-report
+test-results
+
+# Local env & secrets
+.env
+.env.local
+.env.*.local
+*.local
+
+# AWS credentials local to this project (never commit)
+.aws/credentials
+.aws/config
+.aws/sso
+.aws/cli
+.aws/cache
+
+# Amplify generated files
+.amplify
+amplify_outputs*
+amplifyconfiguration*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sw?
