@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "concurrently -k -n api,web -c green,cyan \"npm:dev:api\" \"npm:dev:web\"",
-    "dev:seed": "DEV_SEED=1 npm run dev",
+    "dev:seed": "DEV_SEED=1 ALLOW_DEV_CLOCK=1 VOTE_NOW=2026-12-15T12:00:00-06:00 npm run dev",
     "dev:sim": "DEV_SEED=1 ALLOW_DEV_CLOCK=1 VOTE_NOW=2026-12-26T10:00:00-06:00 npm run dev",
     "dev:presentation": "DEV_SEED=1 ALLOW_DEV_CLOCK=1 VOTE_NOW=2026-12-30T10:00:00-06:00 npm run dev",
     "dev:api": "tsx watch --clear-screen=false scripts/dev-server.ts",
