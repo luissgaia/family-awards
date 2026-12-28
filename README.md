@@ -6,6 +6,60 @@ Aplicación web de votaciones familiares: **15 preguntas**, **10 personas**, un 
 
 ---
 
+## Objetivo y finalidad
+
+**Family Awards 2026** es una aplicación web de votaciones pensada para organizar una premiación de fin de año entre familia, amigos o un grupo cercano. Su objetivo es centralizar la participación de las **10 personas** en un solo lugar: cada integrante entra con un link general, elige su nombre y contesta una papeleta de **15 preguntas** sin necesidad de crear una cuenta.
+
+La finalidad de la aplicación es acompañar todo el proceso de la premiación:
+
+- **Reconocer a las personas del grupo** con categorías divertidas de personalidad, hábitos, ocurrencias y convivencia.
+- **Recopilar anécdotas y momentos del año** mediante preguntas abiertas de postulación que después se votan de forma anónima.
+- **Cerrar con un mensaje especial** escrito por cada persona para recordar el año.
+- **Dar autonomía al administrador** para consultar el avance de participación, compartir el link general, enviar recordatorios y revisar resultados sin exponer las respuestas privadas de los demás.
+- **Presentar los resultados** con una experiencia visual tipo premiación, incluyendo nominados, ganadores, mensajes finales y una lámina de cierre.
+
+### Capturas de los módulos
+
+Todas las capturas fueron generadas con los componentes reales de la aplicación y datos de ejemplo (`npm run dev:seed`) en sus diferentes fases.
+
+#### Entrada y experiencia del votante
+
+| | |
+|---|---|
+| **Pantalla de carga (splash)**<br>![Pantalla de carga inicial de Family Awards 2026](screenshots/01-pantalla-carga-splash.png) | **Landing y selector de nombre**<br>![Landing con selector de nombre](screenshots/02-landing.png) |
+| **Pantalla de carga tipo pase**<br>![Pantalla de carga tipo pase al entrar como votante](screenshots/03-pantalla-carga-pase.png) | **Inicio de la papeleta del votante**<br>![Papeleta de inicio del votante](screenshots/04-papeleta-inicio.png) |
+| **Foto de perfil**<br>![Modal para subir la foto de perfil](screenshots/05-foto-de-perfil.png) | **Pregunta de opción múltiple**<br>![Pregunta de voto por persona](screenshots/06-pregunta-opcion-multiple.png) |
+| **Confirmación de voto**<br>![Modal de confirmación de voto](screenshots/07-confirmar-voto-multiple.png) | **Mis respuestas bloqueadas**<br>![Respuestas registradas que ya no se pueden editar](screenshots/08-mis-respuestas.png) |
+| **Postulación en pregunta abierta**<br>![Formulario de postulación en pregunta abierta](screenshots/09-postulacion-pregunta-abierta.png) | **Confirmación de postulación**<br>![Modal de confirmación de postulación](screenshots/10-confirmar-postulacion.png) |
+| **Pregunta sorpresa: carta**<br>![Carta cayendo del cielo para la pregunta sorpresa](screenshots/11-pregunta-sorpresa-carta.png) | **Pregunta sorpresa: mensaje**<br>![Formulario del mensaje para el año](screenshots/12-pregunta-sorpresa-formulario.png) |
+
+#### Fase final del votante
+
+| | |
+|---|---|
+| **Papeleta en fase final**<br>![Papeleta del votante durante la votación final](screenshots/17-papeleta-fase-final.png) | **Votar por postulación**<br>![Opciones finalistas de una pregunta abierta, incluida la postulación propia](screenshots/18-votar-por-postulacion.png) |
+| **Confirmación de voto final**<br>![Modal de confirmación de voto final](screenshots/19-confirmar-voto-final.png) | |
+
+#### Administración
+
+| | |
+|---|---|
+| **Login de administrador**<br>![Pantalla de acceso al panel de administración](screenshots/13-admin-login.png) | **Panel de avance**<br>![Panel de administración con el avance de participación](screenshots/14-admin-panel-avance.png) |
+| **Link general**<br>![Panel con el link general para compartir](screenshots/15-admin-link-general.png) | **Enviar recordatorio**<br>![Modal para enviar recordatorios a pendientes](screenshots/16-admin-recordatorio.png) |
+| **Resultados: preguntas de opción**<br>![Resultados de las preguntas de voto por persona](screenshots/20-admin-resultados-opcion.png) | **Resultados: preguntas abiertas**<br>![Resultados de las postulaciones y votos finales](screenshots/21-admin-resultados-abiertas.png) |
+| **Resultados: mensajes finales**<br>![Resultados de los mensajes finales](screenshots/22-admin-resultados-mensajes.png) | **Configuración de la presentación**<br>![Configuración de imágenes de preguntas, nominados y cierre](screenshots/23-admin-presentacion-config.png) |
+
+#### Presentación de resultados
+
+| | |
+|---|---|
+| **Portada**<br>![Portada de la presentación de Family Awards 2026](screenshots/24-presentacion-portada.png) | **Nominados de una categoría**<br>![Lámina de nominados de una categoría](screenshots/25-presentacion-nominados.png) |
+| **Ganador de una categoría**<br>![Lámina del ganador de una categoría](screenshots/26-presentacion-ganador.png) | **Nominados de postulaciones**<br>![Lámina de postulaciones finalistas](screenshots/27-presentacion-postulaciones-nominados.png) |
+| **Ganador de postulaciones**<br>![Lámina de la postulación ganadora](screenshots/28-presentacion-postulaciones-ganador.png) | **Mensajes finales**<br>![Lámina de las cartas con los mensajes finales](screenshots/29-presentacion-mensajes.png) |
+| **Lámina final**<br>![Lámina de cierre de la presentación](screenshots/30-presentacion-final.png) | |
+
+---
+
 ## Lo que hace
 
 - **Link general con selector de nombre:** todas las personas entran por `/v` (o eligen su nombre en la landing). La lista se puede buscar por nombre y al elegir a alguien se obtiene su sesión de votante. No hay registro ni contraseña para votar; el token de votante se deriva con HMAC-SHA256 y `LINK_SECRET` (no se guarda en la base de datos).
@@ -121,7 +175,7 @@ npm run dev
 - Admin: <http://localhost:5173/admin> — contraseña local de ejemplo: `family-dev-admin`
 - Link general: `npm run dev:links` o <http://localhost:5173/v>.
 - En desarrollo la API y las fotos viven en memoria (se reinician con el servidor); no se necesita AWS.
-- Datos simulados para el admin: `npm run dev:seed` carga votos, postulaciones, votos finales, mensajes, alias y fotos de ejemplo.
+- Datos simulados para el admin: `npm run dev:seed` carga votos, postulaciones, votos finales, mensajes, alias y fotos de ejemplo, y arranca en la fase de postulaciones (15 dic) para recorrer todas las preguntas.
 - Simulación de votación final: `npm run dev:sim` arranca en fase final (24–29 dic) con respuestas abiertas, votos disponibles y fotos de perfil sembradas.
 - Presentación local: `npm run dev:presentation` arranca con votos simulados y votaciones cerradas (30 dic). En el panel de admin abre «Presentación» para revisar y reemplazar por URL las imágenes de las preguntas y postulaciones, y usa «Ver presentación» para recorrerla.
 
